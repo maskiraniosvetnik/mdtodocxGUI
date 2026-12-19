@@ -1,0 +1,4 @@
+.installed
+__pycache__/
+*.pyc
+MarkdownToDOCX.desktop
